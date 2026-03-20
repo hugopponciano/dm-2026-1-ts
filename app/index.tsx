@@ -1,4 +1,4 @@
-import { SectionListExample } from "@/components/SectionListExample";
+import { FlatListExample } from "@/components/FlatListExample";
 import { useState } from "react";
 import { StyleSheet, Switch, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
@@ -12,8 +12,8 @@ export default function Index() {
   const toggleSwitch = () => setIsEnabled((previousState) => !previousState);
   if (isEnabled) {
     // MyComponent = <ScrollViewApp />;
-    // MyComponent = <FlatListExample />;
-    MyComponent = <SectionListExample />;
+    MyComponent = <FlatListExample />;
+    // MyComponent = <SectionListExample />;
   } else {
     MyComponent = (
       <View
